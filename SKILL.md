@@ -1,21 +1,21 @@
 ---
-name: skill-concierge
+name: ggplanner
 description: |
   Intelligent Skill Router and Workflow Concierge.
   Diagnoses the user's raw request, maps it against their installed skills inventory,
   presents the matched skills with plain-English rationales, enables interactive customization
   (excluding, swapping, or bundling skills), and orchestrates the final multi-skill execution pipeline.
-  Use whenever the user invokes /skill-concierge, asks "what skills should I use", or needs an intelligent workflow orchestrated.
+  Use whenever the user invokes /ggplanner, asks "what skills should I use", or needs an intelligent workflow orchestrated.
 ---
 
-# Skill Concierge: Autonomous Tool Router & Workflow Orchestrator
+# GG Planner: Autonomous Tool Router & Workflow Orchestrator
 
-`skill-concierge` solves skill discovery, selection, and orchestration. Instead of requiring users to remember dozens of slash commands or guess which skill solves their problem, `skill-concierge` acts as an expert pair-programmer that triages requests, matches them to installed skills, and lets the user steer the pipeline before building.
+`ggplanner` solves skill discovery, selection, and orchestration. Instead of requiring users to remember dozens of slash commands or guess which skill solves their problem, `ggplanner` acts as an expert pair-programmer that triages requests, matches them to installed skills, and lets the user steer the pipeline before building.
 
 ---
 
 ## When to Use This Skill
-- The user invokes `/skill-concierge`.
+- The user invokes `/ggplanner`.
 - The user has a broad, vague, or multi-faceted task and doesn't know which skills to combine.
 - The user asks *"which skills do I have for this?"* or *"orchestrate this workflow"*.
 
@@ -59,7 +59,7 @@ Scan the user's installed skills in `~/.gemini/config/skills/` (and active plugi
 Present the proposed lineup as a clean table:
 
 ```markdown
-### 🎯 Skill Concierge Diagnosis
+### 🎯 GG Planner Diagnosis
 [2-3 sentences diagnosing the exact operational problems]
 
 ---

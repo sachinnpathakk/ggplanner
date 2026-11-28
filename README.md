@@ -1,8 +1,8 @@
-# 🎩 Skill Concierge (`skill-concierge`)
+# 🎩 GG Planner (`ggplanner`)
 
 > Autonomous skill discovery, diagnosis, and workflow orchestrator for AI coding agents (Antigravity, Cursor, Claude Code, OpenClaw).
 
-Instead of forcing users to memorize 50+ slash commands or guess which skill solves their problem, `skill-concierge` acts as an intelligent pair-programmer: it diagnoses your raw request, matches it against your installed skills, lets you exclude or swap tools interactively, and chains the selected skills together to build the final deliverable.
+Instead of forcing users to memorize 50+ slash commands or guess which skill solves their problem, `ggplanner` acts as an intelligent pair-programmer: it diagnoses your raw request, matches it against your installed skills, lets you exclude or swap tools interactively, and chains the selected skills together to build the final deliverable.
 
 ---
 
@@ -19,12 +19,12 @@ Instead of forcing users to memorize 50+ slash commands or guess which skill sol
 
 ### For Google Antigravity Users:
 ```bash
-git clone https://github.com/sachinnpathakk/skill-concierge.git ~/.gemini/config/skills/skill-concierge
+git clone https://github.com/sachinnpathakk/ggplanner.git ~/.gemini/config/skills/ggplanner
 ```
 
 ### For Cursor / Claude Code / VS Code:
 ```bash
-git clone https://github.com/sachinnpathakk/skill-concierge.git .agent/skills/skill-concierge
+git clone https://github.com/sachinnpathakk/ggplanner.git .agent/skills/ggplanner
 ```
 
 ---
@@ -34,11 +34,11 @@ git clone https://github.com/sachinnpathakk/skill-concierge.git .agent/skills/sk
 In chat, invoke:
 
 ```text
-/skill-concierge I want to build a landing page for my new brand
+/ggplanner I want to build a landing page for my new brand
 ```
 or
 ```text
-/skill-concierge audit my current website and fix the copy and UI
+/ggplanner audit my current website and fix the copy and UI
 ```
 
 The concierge will immediately break down your problem, show you your matching skills, and wait for your green light.
